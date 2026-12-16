@@ -1,0 +1,6 @@
+{
+  "name": "Deccan Relay",
+  "description": "The Same Day Reply Fix on WhatsApp for web design and digital marketing agencies in Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
