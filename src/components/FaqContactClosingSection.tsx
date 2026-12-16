@@ -106,7 +106,7 @@ export function FaqContactClosingSection() {
                   )}`}
                   whileHover={prefersReducedMotion ? undefined : { y: -2 }}
                   whileTap={prefersReducedMotion ? undefined : { scale: 0.98 }}
-                  className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#C8F26B] text-[#0F2A22] px-7 py-4 text-base font-semibold whitespace-nowrap shrink-0 hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F2A22]"
+                  className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#C8F26B] text-[#0F2A22] px-6 sm:px-7 py-4 text-sm sm:text-base font-semibold whitespace-nowrap shrink-0 hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F2A22]"
                 >
                   <Mail className="w-4 h-4 shrink-0" aria-hidden="true" />
                   <span>Email {SITE.founderFirstName} to book</span>
@@ -120,16 +120,19 @@ export function FaqContactClosingSection() {
                   {copied ? (
                     <>
                       <Check className="w-4 h-4 shrink-0" aria-hidden="true" />
-                      <span>Copied {SITE.email}</span>
+                      <span>Email copied</span>
                     </>
                   ) : (
                     <>
                       <Copy className="w-4 h-4 shrink-0" aria-hidden="true" />
-                      <span>Copy {SITE.email}</span>
+                      <span>Copy email</span>
                     </>
                   )}
                 </button>
               </div>
+              <p className="mt-4 text-sm text-[#0F2A22]/65 break-all">
+                {SITE.email}
+              </p>
             </div>
           </RevealBlock>
         </div>

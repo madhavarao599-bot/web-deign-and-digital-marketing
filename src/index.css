@@ -40,8 +40,8 @@ input[type="range"].relay-slider::-webkit-slider-thumb {
   width: 26px;
   height: 26px;
   border-radius: 9999px;
-  background: #0F2A22;
-  border: 3px solid #C8F26B;
+  background: #C8F26B;
+  border: 3px solid #0F2A22;
   cursor: pointer;
   transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -54,8 +54,8 @@ input[type="range"].relay-slider::-moz-range-thumb {
   width: 26px;
   height: 26px;
   border-radius: 9999px;
-  background: #0F2A22;
-  border: 3px solid #C8F26B;
+  background: #C8F26B;
+  border: 3px solid #0F2A22;
   cursor: pointer;
   transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
 }

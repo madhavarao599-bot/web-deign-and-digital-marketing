@@ -78,7 +78,7 @@ export const HERO_CHAT_TABS: ChatTab[] = [
   },
   {
     id: 'booking',
-    label: 'Calendar booking',
+    label: 'Book a call',
     leadName: 'Rohan · B2B SaaS',
     messages: [
       {
