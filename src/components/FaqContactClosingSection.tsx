@@ -84,7 +84,7 @@ export function FaqContactClosingSection() {
         </div>
       </section>
 
-      {/* Contact section (opened by every "Book a free audit call" button; zero forms or popups) */}
+      {/* Contact section */}
       <section id="contact" className="pb-16 sm:pb-24 bg-[#F4F2EC] scroll-mt-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <RevealBlock>
@@ -93,24 +93,24 @@ export function FaqContactClosingSection() {
                 Book your free 1:1 audit call
               </p>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#0F2A22] mb-3">
-                Write to {SITE.founderFirstName} to pick your call time
+                Pick a time on {SITE.founderFirstName}&apos;s calendar
               </h2>
               <p className="text-base text-[#0F2A22]/75 leading-relaxed max-w-2xl mb-7">
-                No forms to fill out. Send a quick note with your studio name and a time that suits you in {SITE.city}, and we will send your calendar invite.
+                No forms to fill out. Choose a slot directly on our calendar or send a quick email if you prefer.
               </p>
 
               <div className="flex flex-wrap items-center gap-3">
-                <motion.a
+                <CallToActionButton />
+
+                <a
                   href={`mailto:${SITE.email}?subject=${encodeURIComponent(
                     `Free audit call request - ${SITE.businessName}`
                   )}`}
-                  whileHover={prefersReducedMotion ? undefined : { y: -2 }}
-                  whileTap={prefersReducedMotion ? undefined : { scale: 0.98 }}
-                  className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#C8F26B] text-[#0F2A22] px-6 sm:px-7 py-4 text-sm sm:text-base font-semibold whitespace-nowrap shrink-0 hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F2A22]"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#F4F2EC] text-[#0F2A22] border border-[#0F2A22]/15 px-5 py-4 text-sm font-semibold whitespace-nowrap hover:bg-[#E7E4DA] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F2A22]"
                 >
                   <Mail className="w-4 h-4 shrink-0" aria-hidden="true" />
-                  <span>Email {SITE.founderFirstName} to book</span>
-                </motion.a>
+                  <span>Email {SITE.founderFirstName}</span>
+                </a>
 
                 <button
                   type="button"

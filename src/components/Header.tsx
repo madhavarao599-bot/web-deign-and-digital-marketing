@@ -36,6 +36,8 @@ export function Header() {
         <div className="flex items-center shrink-0">
           <motion.a
             href={SITE.bookingHref}
+            target="_blank"
+            rel="noopener noreferrer"
             whileHover={prefersReducedMotion ? undefined : { y: -1 }}
             whileTap={prefersReducedMotion ? undefined : { scale: 0.97 }}
             className="inline-flex items-center justify-center rounded-full bg-[#C8F26B] text-[#0F2A22] px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-semibold whitespace-nowrap shrink-0 hover:brightness-95 transition-[filter] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C8F26B]"

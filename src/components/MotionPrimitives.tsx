@@ -101,6 +101,8 @@ export function CallToActionButton({
   return (
     <motion.a
       href={SITE.bookingHref}
+      target="_blank"
+      rel="noopener noreferrer"
       whileHover={prefersReducedMotion ? undefined : { y: -2 }}
       whileTap={prefersReducedMotion ? undefined : { scale: 0.98 }}
       transition={{ duration: 0.16, ease: [0.16, 1, 0.3, 1] }}

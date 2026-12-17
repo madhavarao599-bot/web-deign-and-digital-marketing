@@ -8,7 +8,7 @@ export const SITE = {
   email: 'madhava.rao599@gmail.com',
   offerName: 'The Same Day Reply Fix',
   whatsappNumber: '',
-  bookingHref: '#contact',
+  bookingHref: 'https://cal.com/dlonlineservice/upi',
 } as const;
 
 export interface ChatMessage {
